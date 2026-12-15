@@ -1,0 +1,38 @@
+{
+  "name": "live2d-from-image",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Build, tune and verify Live2D models from illustrations with PSD2Live",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:python:live2d": "uv run --quiet --python 3.12 --no-project --no-config --no-build --exclude-newer P7D --with pytest==9.2.0 --with pytest-cov==7.1.0 --with pillow==13.0.0 --with numpy==2.5.5 --with opencv-python-headless==5.1.0.95 --with scipy==1.18.1 python -I -B -m pytest -q -p no:cacheprovider scripts --cov=live2d_pipeline --cov=rig_tools --cov=studio --cov=nb3_parts --cov-report=term-missing --cov-branch --cov-fail-under=95",
+    "format": "prettier --write \"**/*.{js,mjs,json,md,yaml,yml}\"",
+    "format:check": "prettier --check \"**/*.{js,mjs,json,md,yaml,yml}\"",
+    "check": "pnpm format:check && pnpm test:coverage && pnpm test:python:live2d",
+    "rig": "uv run --quiet --python 3.12 --no-project --no-config --no-build --exclude-newer P7D --with pillow==13.0.0 --with numpy==2.5.5 python -I -B -X utf8 scripts/rig_tools.py",
+    "studio": "uv run --quiet --python 3.12 --no-project --no-config --no-build --exclude-newer P7D --with pillow==13.0.0 --with numpy==2.5.5 --with scipy==1.18.1 --with psd-tools==1.27.0 --with attrs==26.1.0 python -I -B -X utf8 scripts/studio.py",
+    "l2d": "uv run --quiet --python 3.12 --no-project --no-config --no-build --exclude-newer P7D --with pillow==13.0.0 --with numpy==2.5.5 --with opencv-python-headless==5.1.0.95 --with scipy==1.18.1 --with psd-tools==1.27.0 --with attrs==26.1.0 python -I -B -X utf8 scripts/live2d_pipeline.py",
+    "fixture": "uv run --quiet --python 3.12 --no-project --no-config --no-build --exclude-newer P7D --with pillow==13.0.0 --with numpy==2.5.5 python -I -B -X utf8 e2e/fixture.py",
+    "test:e2e": "uv run --quiet --python 3.12 --no-project --no-config --no-build --exclude-newer P7D --with pillow==13.0.0 --with numpy==2.5.5 --with scipy==1.18.1 --with psd-tools==1.27.0 --with attrs==26.1.0 python -I -B -X utf8 e2e/export.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shino369/live2d-from-image.git"
+  },
+  "author": "shino369",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24",
+    "pnpm": ">=12.14.0"
+  },
+  "packageManager": "pnpm@12.14.0+sha512.c18ba6d87993d3d164cb5e8948f32b2c06ee854487e06cd8d86781342fb3e5bb4634367034711e86802baa9c37bea906ce1929ad08d70884c97d801df13389a6",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.0",
+    "playwright": "1.65.2",
+    "prettier": "^3.10.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.0"
+  }
+}

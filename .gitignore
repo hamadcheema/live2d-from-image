@@ -1,0 +1,17 @@
+node_modules/
+coverage/
+.coverage
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+work/
+*.psd
+*.psd2live
+*.moc3
+*.p2lrt
+_mcp_*
+.env*
+*.key
+*.pem

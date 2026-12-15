@@ -1,0 +1,50 @@
+{
+  "disable_modifiers": ["hair", "mouth.outline"],
+  "author_axes": [
+    {
+      "summary": "Fringe sway",
+      "parameter": {
+        "id": "ParamFringeX",
+        "name": "Fringe sway",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "layer:fringe",
+          "value": -1,
+          "operations": [{ "type": "translate", "delta": [-0.018, 0] }]
+        },
+        {
+          "target": "layer:fringe",
+          "value": 1,
+          "operations": [{ "type": "translate", "delta": [0.018, 0] }]
+        }
+      ]
+    }
+  ],
+  "physics_modifiers": [
+    {
+      "id": "PhysFringe",
+      "name": "Fringe sway",
+      "layer_ids": ["fringe"],
+      "inputs": [
+        { "parameter": "ParamAngleX", "weight": 70, "type": "x" },
+        { "parameter": "ParamAngleZ", "weight": 30, "type": "angle" }
+      ],
+      "outputs": [{ "parameter": "ParamFringeX", "vertex": 1, "scale": 2.25 }],
+      "segments": [
+        { "length": 10, "mobility": 0.95, "delay": 0.9, "acceleration": 1.2 },
+        { "length": 12, "mobility": 0.92, "delay": 0.85, "acceleration": 1.0 }
+      ]
+    }
+  ],
+  "vts_tracking": true,
+  "web_ui": {
+    "title": "Motion probe",
+    "sliders": true,
+    "camera": true,
+    "toggles": []
+  }
+}

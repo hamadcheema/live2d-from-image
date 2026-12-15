@@ -1,0 +1,17 @@
+{
+  "wink": { "ParamEyeLOpen": 0, "ParamEyeLSmile": 1, "ParamMouthForm": 1 },
+  "smug": {
+    "ParamEyeLOpen": 0.64,
+    "ParamEyeROpen": 0.64,
+    "ParamBrowLY": 0.2,
+    "ParamBrowRY": 0.2,
+    "ParamMouthForm": 0.8
+  },
+  "grin": {
+    "ParamEyeLSmile": 1,
+    "ParamEyeRSmile": 1,
+    "ParamEyeLOpen": 0,
+    "ParamEyeROpen": 0,
+    "ParamMouthForm": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "regions": [
+    [146, 138, 19, 11],
+    [466, 138, 19, 11],
+    [786, 138, 19, 11]
+  ],
+  "max_region_mae": 5,
+  "max_mae": 3,
+  "min_motion": 2,
+  "min_driver_span": 0.05,
+  "max_limit_s": 0.25
+}

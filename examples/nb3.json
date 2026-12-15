@@ -1,0 +1,24 @@
+{
+  "reference": "front.png",
+  "layers": [
+    {
+      "id": "back",
+      "description": "Rear hair only, including roots behind the face",
+      "tags": ["hair", "back"],
+      "repair": {
+        "mask": "roots.png",
+        "description": "Complete hair inside the white area behind the head. Match surrounding colour and direction."
+      }
+    },
+    {
+      "id": "face",
+      "description": "Face base without facial features or bangs",
+      "tags": ["face"]
+    },
+    {
+      "id": "fringe",
+      "description": "Front hair, no rear hair or facial features",
+      "tags": ["hair", "front"]
+    }
+  ]
+}

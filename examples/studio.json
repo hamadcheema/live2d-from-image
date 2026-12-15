@@ -1,0 +1,29 @@
+{
+  "name": "Maple",
+  "order": [
+    ["back", "neck"],
+    ["neck", "torso"]
+  ],
+  "swings": [
+    {
+      "id": "ParamFringeX",
+      "layers": ["fringe"],
+      "pivot": [0.5, 0.15],
+      "degrees": 5,
+      "scale": 3.2
+    }
+  ],
+  "corrections": [
+    {
+      "axis": "ParamAngleX",
+      "target": "iris_right",
+      "key": 25,
+      "response": [
+        [240, 0],
+        [0, 210]
+      ],
+      "residual": [2, 1],
+      "fraction": 0.5
+    }
+  ]
+}

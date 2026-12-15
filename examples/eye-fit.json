@@ -1,0 +1,8 @@
+{
+  "response": [
+    [2, 1],
+    [0, 4]
+  ],
+  "residual": [5, 4],
+  "fraction": 0.5
+}
